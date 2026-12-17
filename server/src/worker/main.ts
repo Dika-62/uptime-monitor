@@ -1,5 +1,5 @@
 import { runChecks } from "./runChecks.js";
-import { pool } from "./db.js";
+import { pool } from "../db/pool.js";
 
 const INTERVAL_MS = 15_000; // untuk uji coba; nanti 60_000
 

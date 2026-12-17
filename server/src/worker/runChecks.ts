@@ -1,5 +1,5 @@
-import { checkUrl } from "./check.js";
-import { pool } from "./db.js";
+import { checkUrl } from "../checker/checkUrl.js";
+import { pool } from "../db/pool.js";
 
 type Monitor = { id: number; name: string; url: string };
 

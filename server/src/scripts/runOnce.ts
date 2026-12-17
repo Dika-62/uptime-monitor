@@ -1,5 +1,5 @@
-import { runChecks } from "./runChecks.js";
-import { pool } from "./db.js";
+import { runChecks } from "../worker/runChecks.js";
+import { pool } from "../db/pool.js";
 
 runChecks()
   .catch((err) => {

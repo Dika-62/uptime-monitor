@@ -1,6 +1,6 @@
 import Fastify from "fastify";
 import { z } from "zod";
-import { pool } from "./db.js";
+import { pool } from "./src/db/pool.js";
 
 const app = Fastify({ logger: true });
 
