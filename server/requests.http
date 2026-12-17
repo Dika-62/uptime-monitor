@@ -1,0 +1,34 @@
+@host = http://127.0.0.1:3000
+
+### health
+GET {{host}}/health
+
+### list monitors
+GET {{host}}/monitors
+
+### create monitor
+POST {{host}}/monitors
+Content-Type: application/json
+
+{ "name": "GitHub", "url": "https://github.com" }
+
+### invalid url
+POST {{host}}/monitors
+Content-Type: application/json
+
+{ "name": "x", "url": "javascript:alert(1)" }
+
+### empty name
+POST {{host}}/monitors
+Content-Type: application/json
+
+{ "name": "   ", "url": "https://example.com/a" }
+
+### results
+GET {{host}}/monitors/1/results?limit=5
+
+### delete monitor 1
+DELETE {{host}}/monitors/1
+
+### delete monitor 36
+DELETE {{host}}/monitors/36
